@@ -16,6 +16,36 @@ putCandidateByID
 
 deleteCandidateByID
 
+getCandidateAttachmentsByID
+
+postCandidateAttachmentsByID
+
+getCandidateAttachmentsByAttachmentID
+
+putCandidateAttachmentsByAttachmentID
+
+getCandidateActivitiesByID
+
+postCandidateActivitiesByID
+
+getCandidateResumesByID
+
+postCandidateResumesByID
+
+putCandidateResumesByID
+
+getCandidateBlindedByID
+
+postCandidateBlindedByID
+
+putCandidateBlindedByID
+
+getCandidatesActivities
+
+getCandidatesActivitiesByActivityID
+
+getCandidatesDistinctFields
+
 ## Companies
 
 getCompanies
